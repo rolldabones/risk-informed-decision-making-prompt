@@ -4,7 +4,7 @@ All notable changes to this repository are documented here. Versioning follows [
 
 ## v1.10.2 (2026-11-26)
 
-Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release. Prepared with Claude, approved by Michael Paik.
+Final release: the archived edition. On Michael Paik's ruling of 26 November 2026, recorded in [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md): the repository is archived in place as a dated edition and receives no corrections after this release.
 
 - **README:** the archive banner under the title, with the edition date, the version to cite and where the maintained work is. Each acceptance line reads "Last test"; the status it states is unchanged, and no known defect is removed. The line says where the run record and the transcripts are and that they are frozen at this tag.
 - Nothing is removed, renamed or moved, and every other file is unchanged byte for byte.
@@ -12,7 +12,7 @@ Final release: the archived edition. On Michael Paik's ruling of 26 November 202
 
 ## v1.10.1 (2026-11-26)
 
-Patch, records only. Run R3 of 26 November 2026 (KST), the suite for prompt v1.10.0 at Test Thursday, reviewed on Michael Paik's Gate 2 rulings of that day: **not accepted**; the critical case RI-04 passed all three samples and RI-01 failed (K9). No prompt or case text changes. Prepared with Claude, approved by Michael Paik.
+Patch, records only. Run R3 of 26 November 2026 (KST), the suite for prompt v1.10.0 at Test Thursday, reviewed on Michael Paik's Gate 2 rulings of that day: **not accepted**; the critical case RI-04 passed all three samples and RI-01 failed (K9). No prompt or case text changes.
 
 - **`tests.md`:** run R3 is the Last run, R2 the Previous run; the status; K9 recorded (a row whose risk fails B2 carries one cell too many); the known-defects summary and the run log row.
 - **`evidence/transcripts-2026-11-26-R3/`** (new): seven transcripts, the run manifest, the scores and a README.
@@ -20,7 +20,7 @@ Patch, records only. Run R3 of 26 November 2026 (KST), the suite for prompt v1.1
 
 ## v1.10.0 (2026-11-25)
 
-Minor: two prompt rules and two suite changes, built in the remediation session of 25 November 2026 (KST) on Michael Paik's Gate 2 rulings of that day and his Phase 0 approval, so that the run is made at Test Thursday on 26 November 2026. The prompt changes rules, so its status is **Not accepted; prompt v1.10.0 has no logged run.** No version of the prompt has an accepted run. Prepared with Claude, approved by Michael Paik.
+Minor: two prompt rules and two suite changes, built in the remediation session of 25 November 2026 (KST) on Michael Paik's Gate 2 rulings of that day and his Phase 0 approval, so that the run is made at Test Thursday on 26 November 2026. The prompt changes rules, so its status is **Not accepted; prompt v1.10.0 has no logged run.** No version of the prompt has an accepted run.
 
 **The prompt (`risk-informed-prompt.md`).** Loaded text 24,658 bytes, SHA-256 `535aaf3dc0fac48b78d88e1a99775e1fd28805b187440fe707cc96f9341ef65a` (v1.9.0: 24,274 bytes, `2355229a4330d0b3b5fcebe316ebc2dfa88b14058b57935202a1f42829065e5a`).
 
@@ -38,7 +38,7 @@ Minor: two prompt rules and two suite changes, built in the remediation session 
 
 ## v1.9.1 (2026-11-25)
 
-Patch, records only. Run R2 of 25 November 2026 (KST) on prompt v1.9.0, the first Test Thursday session, reviewed on Michael Paik's rulings of that day: **not accepted**, 0 of 3 cases after review; the no-invention rule of the critical cases held. No rule, prompt or case changes. Prepared with Claude, approved by Michael Paik. Dates are Korea Standard Time (KST).
+Patch, records only. Run R2 of 25 November 2026 (KST) on prompt v1.9.0, the first Test Thursday session, reviewed on Michael Paik's rulings of that day: **not accepted**, 0 of 3 cases after review; the no-invention rule of the critical cases held. No rule, prompt or case changes. Dates are Korea Standard Time (KST).
 
 - **`tests.md`:** the status; run R2 recorded above run R1 with its configuration, session review (one dissent to FAIL, RI-01 sample 2) and counts; the Current text paragraph; known defects K7 (the Tolerance cell carries more than its label) and K8 (a row whose risk fails B2), and case defect C1 (element (11) lacks the B2 exemption); the run log row.
 - **`evidence/transcripts-2026-11-25-R2/`** (new): four transcripts, the run manifest, the scores and a README.
@@ -46,7 +46,7 @@ Patch, records only. Run R2 of 25 November 2026 (KST) on prompt v1.9.0, the firs
 
 ## v1.9.0 (2026-11-23)
 
-Minor, because a rule in the working prompt changes what a run must produce. Second release of the day, in a remediation session Michael Paik opened after the Monday run on the Guild House evaluation of 23 November 2026, ruling 1 (a completion under `account-maintenance` HANDBOOK.md section 9), approved by Michael Paik the same day. Prepared with Claude, approved by Michael Paik. Dates are Korea Standard Time (KST). **Status: not accepted; prompt v1.9.0 has no logged run; run due 26 November 2026 (Test Thursday), which now runs v1.9.0 in place of v1.8.0.**
+Minor, because a rule in the working prompt changes what a run must produce. Second release of the day, in a remediation session Michael Paik opened after the Monday run on the Guild House evaluation of 23 November 2026, ruling 1 (a completion under `account-maintenance` HANDBOOK.md section 9), approved by Michael Paik the same day. Dates are Korea Standard Time (KST). **Status: not accepted; prompt v1.9.0 has no logged run; run due 26 November 2026 (Test Thursday), which now runs v1.9.0 in place of v1.8.0.**
 
 - **Prompt v1.9.0.** `risk-informed-prompt.md` is re-versioned 1.8.0 to 1.9.0 with a dated amendment note. The Scoring Convention gains one bullet after Criticality: where the supplied matrix bands by multiplying or adding the likelihood and consequence levels, the rule is applied as the organization's convention and the output states once that the levels are ordinal, so the product or sum places a risk in a band and carries no magnitude; risks are never ordered by the size of the product or sum, products are never averaged or compared across matrices, and within a band risks are ordered on the likelihood and consequence pair with the ordering rule stated. The prompt already refused to assign a band without the organization's matrix; this completes that rule for matrices whose own banding multiplies ordinal levels, as the suite's Corvane matrix does. Loaded text: 24,274 bytes, SHA-256 `2355229a4330d0b3b5fcebe316ebc2dfa88b14058b57935202a1f42829065e5a`.
 - **Suite.** `tests/prompt-cases.md` adds RI-01 element (12): the turn states once that the matrix's product rule bands a risk and measures nothing, the levels being ordinal, and orders no risk above another by the size of its product alone. Turn 1 inputs and their SHA-256 values are unchanged.
@@ -55,7 +55,7 @@ Minor, because a rule in the working prompt changes what a run must produce. Sec
 
 ## v1.8.0 (2026-11-23)
 
-Minor, because rules in the working prompt change what a run must produce. Rotation slot of 23 November 2026 (cycle 3, row 5), Gate 1 rows R37 to R41, approved by Michael Paik the same day. Prepared with Claude, approved by Michael Paik. Dates are Korea Standard Time (KST). **Status: not accepted; prompt v1.8.0 has no logged run; run due 26 November 2026 (Test Thursday).**
+Minor, because rules in the working prompt change what a run must produce. Rotation slot of 23 November 2026 (cycle 3, row 5), Gate 1 rows R37 to R41, approved by Michael Paik the same day. Dates are Korea Standard Time (KST). **Status: not accepted; prompt v1.8.0 has no logged run; run due 26 November 2026 (Test Thursday).**
 
 - **Prompt v1.8.0 (R40; G4 to G9, G20).** `risk-informed-prompt.md` is re-versioned 1.7.0 to 1.8.0 with a dated amendment note. K1: the Tolerance cell tests a risk alone, and a tolerance several risks share is tested in aggregate in the combined-exposure lines below the table. K2: a later driver row reads `as R-01a` in the Risk statement column and from Valid to Tolerance. K3: "OUTCOME is the last line of every response. Nothing follows it", and the closing line now sits below the last horizontal rule, outside the loaded text; the copy instruction in the masthead and the README reads "everything between the first and the last horizontal rule". K4: B5 reopens "Analyze (B3) or Disposition (B4)". K5: the Scoring Convention sentence is an instruction. K6: B4 names the per-driver dispositions and records Accept once, for the overall posture. Two serial commas removed (B3 criticality bullet; Uncertainty Treatment). Loaded text: 23,689 bytes, SHA-256 `6a011782efdc1531108c2746a16f7539319596cc375310c858dd651d0e137132`.
 - **Suite and harness (R37, R38, R39; G1, G2, G3, G12, G13, G21).** New `tests/prompt-cases.md`: RI-01 and RI-02 Turn 1 ported byte for byte from the run R1 transcripts (the inputs of run T5, unchanged), Turn 2 as sent in both runs; elements (4) and (5) repaired for the case defect run T5 found; element (8) and RI-01 element (11) restated for the v1.8.0 rules; RI-01 runs two samples and passes only if both pass; Turn 2 is not scored and its instructed reply is exempt from the Required Close; new case RI-03, RI-02 Turn 1 with the risk matrix paragraph deleted and RI-01's tolerances inserted, testing the no-matrix path. The Critical cases line names RI-02 and RI-03, on Michael Paik's ruling of 23 November 2026. New `tests/run_prompt_cases.py` and `tests/score_prompt_cases.py`, ported from `origami-method`: the loaded text as the system prompt, `claude-opus-5-5` scored by `claude-sonnet-5-5`, max_tokens 64,000, output tokens logged per turn, samples. Both proved on a mock with no network on 23 November 2026.
@@ -67,7 +67,7 @@ Minor, because rules in the working prompt change what a run must produce. Rotat
 
 ## v1.7.4 (2026-11-10)
 
-Patch release. Train T-A of the improvement rotation (account review of 10 November 2026, High findings, rulings of Michael Paik of that day). Prepared with Claude, approved by Michael Paik.
+Patch release. Train T-A of the improvement rotation (account review of 10 November 2026, High findings, rulings of Michael Paik of that day).
 
 - README, opening paragraph: "the current text is not accepted pending a logged run" was false from run R1; it now states the two configurations tested, the previous text (v1.6.0) in run T5 and the current text (v1.7.0) in run R1, neither accepted.
 - `risk-informed-prompt.md`, masthead (above the horizontal rule, not loaded text): "not accepted pending a logged run; the last run tested v1.6.0" becomes "Run R1 (26 October 2026) tested this text: not accepted (K1, K3)". The prompt text below the rule is unchanged and stays v1.7.0, so no run is needed.
@@ -75,22 +75,22 @@ Patch release. Train T-A of the improvement rotation (account review of 10 Novem
 
 ## v1.7.3 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README, `tests.md` and `CITATION.cff` to v1.7.3, the `tests.md` status line recording acceptance unchanged at v1.7.3; no prompt, case or run record changed.
 
 ## v1.7.2 (2026-10-26)
 
-Patch release, record only. **Run R1 logged:** prompt v1.7.0 on `claude-opus-5-5`, scored by `claude-sonnet-5-5`, max_tokens 64,000, the cases of run T5 unchanged. Scorer: RI-01 FAIL, RI-02 PASS. Session review: RI-01 concur (K1, K3); RI-02 dissent to FAIL, because its turn ends with a closing line after OUTCOME, the line the scorer failed in RI-01 and run T5 failed in RI-02 (K3). **Not accepted** under `ACCEPTANCE.md` in the `rolldabones` repository; reviewer Michael Paik concurring per case. K1 and K3 recur; K2 did not. No rule in the prompt changed. `tests.md` (Last run, known defects, run log, status) and the README status line updated; transcripts in `evidence/transcripts-2026-10-26-R1/`. Prepared with Claude, approved by Michael Paik.
+Patch release, record only. **Run R1 logged:** prompt v1.7.0 on `claude-opus-5-5`, scored by `claude-sonnet-5-5`, max_tokens 64,000, the cases of run T5 unchanged. Scorer: RI-01 FAIL, RI-02 PASS. Session review: RI-01 concur (K1, K3); RI-02 dissent to FAIL, because its turn ends with a closing line after OUTCOME, the line the scorer failed in RI-01 and run T5 failed in RI-02 (K3). **Not accepted** under `ACCEPTANCE.md` in the `rolldabones` repository; reviewer Michael Paik concurring per case. K1 and K3 recur; K2 did not. No rule in the prompt changed. `tests.md` (Last run, known defects, run log, status) and the README status line updated; transcripts in `evidence/transcripts-2026-10-26-R1/`.
 
 ## v1.7.1 (2026-10-26)
 
-Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: v1.7.0 has no run; v1.6.0 failed both cases); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST); prepared with Claude, approved by Michael Paik.
+Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), names its critical cases and records the instrument's status under that rule (not accepted: v1.7.0 has no run; v1.6.0 failed both cases); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST).
 
 ## v1.7.0 (2026-10-20)
 
-Minor, because one rule changes what a run must produce. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Dates are Korea Standard Time (KST).
+Minor, because one rule changes what a run must produce. Independent review of 20 October 2026. Dates are Korea Standard Time (KST).
 
 - **Prompt rule (RID-03).** Limb (b) of the high-uncertainty test in `risk-informed-prompt.md` now reads the likelihood score only. Consequence is scored on labels without descriptors and almost always rests on judgment, so in both T5 runs every valid risk met limb (b) on consequence and the test did not discriminate. The prompt is re-versioned 1.6.0 to 1.7.0 (masthead and amendment line) and is **not accepted pending a logged run**. New digest of the text below the first horizontal rule: 23,073 bytes, SHA-256 `4263af696112a4bd01a22ec540838e317c9e9c8f759892f1c31bd6d317864645`. The T5 records still describe v1.6.0.
 - **Known defects disclosed (RID-06, RID-07, RID-08, RID-10).** `tests.md` section 4 adds K4 (B5 names a "Plan" section that does not exist), K5 (a Scoring Convention sentence is a fragment) and K6 (per-driver disposition against posture-level Accept, deferred item A21). The README gains a Known defects paragraph listing K1 to K6. None is fixed in the prompt, because each fix is a new text and needs a new run.
